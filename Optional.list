@@ -1,8 +1,8 @@
 # Geetv
-DOMAIN-SUFFIX,cf.sfcj.org
-DOMAIN-SUFFIX,media.emby.pro
+DOMAIN,cf.sfcj.org
+DOMAIN,media.emby.pro
 # paul
-DOMAIN-SUFFIX,cf.imetyou.top
+DOMAIN,cf.imetyou.top
 # yusen
 DOMAIN,yuchu.tv
 # CCemby
